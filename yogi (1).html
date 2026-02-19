@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita - Ancient Wisdom & Teachings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🕉️ Bhagavad Gita</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#chapters">Chapters</a></li>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#teachings">Teachings</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bhagavad Gita</h1>
+            <p>The Divine Song - Ancient Wisdom for Modern Life</p>
+            <button class="btn" onclick="document.getElementById('chapters').scrollIntoView()">Explore Teachings</button>
+        </div>
+    </header>
+
+    <section id="chapters" class="chapters">
+        <div class="container">
+            <h2>18 Chapters of Wisdom</h2>
+            <div class="chapters-grid" id="chaptersContainer">
+                <!-- Dynamically loaded chapters -->
+            </div>
+        </div>
+    </section>
+
+    <section id="characters" class="characters">
+        <div class="container">
+            <h2>Key Characters</h2>
+            <p class="section-intro">Meet the divine personalities that shaped this eternal dialogue</p>
+            <div class="characters-grid" id="charactersContainer">
+                <!-- Dynamically loaded characters -->
+            </div>
+        </div>
+    </section>
+
+    <section id="teachings" class="teachings">
+        <div class="container">
+            <h2>Key Teachings</h2>
+            <div class="teachings-grid">
+                <div class="teaching-card">
+                    <h3>Dharma (Duty)</h3>
+                    <p>Your duty is to perform actions without attachment to results. Act with righteousness and integrity.</p>
+                </div>
+                <div class="teaching-card">
+                    <h3>Karma Yoga</h3>
+                    <p>The path of action without desire. Perform your duties selflessly for the greater good.</p>
+                </div>
+                <div class="teaching-card">
+                    <h3>Bhakti (Devotion)</h3>
+                    <p>Pure devotion and love toward the divine. Surrender yourself to the cosmic consciousness.</p>
+                </div>
+                <div class="teaching-card">
+                    <h3>Moksha (Liberation)</h3>
+                    <p>Liberation from the cycle of birth and death through self-realization and spiritual growth.</p>
+                </div>
+                <div class="teaching-card">
+                    <h3>Meditation</h3>
+                    <p>Stillness of mind leads to clarity. Through meditation, achieve union with the divine.</p>
+                </div>
+                <div class="teaching-card">
+                    <h3>Equanimity</h3>
+                    <p>Remain calm and balanced in success and failure, joy and sorrow. This is true wisdom.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="verses" class="verses">
+        <div class="container">
+            <h2>Daily Verse</h2>
+            <div class="verse-container">
+                <p id="dailyVerse" class="verse-text"></p>
+                <button class="btn" onclick="loadNewVerse()">Next Verse</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Bhagavad Gita</h2>
+            <p>The Bhagavad Gita is a 700-verse Hindu scripture that is part of the epic Mahabharata. It presents a conversation between Prince Arjuna and Lord Krishna on the battlefield of Kurukshetra, addressing fundamental questions about life, duty, and spiritu
